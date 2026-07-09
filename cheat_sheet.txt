@@ -1,0 +1,18 @@
+# Docker events
+docker events
+docker inspect (container name)
+docker run -it (container name)
+docker ps # shows running containers
+docker ps --all # shows all the containers
+docker images # shows all the images
+docker exec -it (container_name) /bin/bash # enter the app container
+docker logs (container_name) # show logs of a particular container
+docker build -t (app_name) . # builds an image of an application
+docker -p 5000:5000 (app_name) # runs a container from an image, exposes the local port to the external port
+docker stop (container_name)
+docker restart (container_name)
+docker rm (container name)
+docker rmi (image_name)
+docker commit (container_name) (new_image_name) # commit a container as a new image
+docker network ls # list networks
+
